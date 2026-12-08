@@ -664,7 +664,7 @@ MonoBehaviour:
   - {fileID: 4106063128650581614}
   customLoaderName: 
   m_renderMode: 1
-  m_latencyOptimization: 0
+  m_latencyOptimization: 1
   m_autoColorSubmissionMode: 1
   m_colorSubmissionModes:
     m_List: 00000000i
@@ -717,7 +717,7 @@ MonoBehaviour:
   featureIdInternal: com.unity.openxr.feature.input.handjointsmotionrange
   openxrExtensionStrings: XR_EXT_hand_joints_motion_range
   company: Unity
-  priority: 0
+  priority: -101
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
@@ -1760,7 +1760,7 @@ MonoBehaviour:
   featureIdInternal: com.unity.openxr.feature.input.handjointsmotionrange
   openxrExtensionStrings: XR_EXT_hand_joints_motion_range
   company: Unity
-  priority: 0
+  priority: -101
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
@@ -1800,7 +1800,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f647cc0545697264a9878224faada6d5, type: 3}
   m_Name: MetaQuestFeature Android
   m_EditorClassIdentifier: Unity.XR.OpenXR.Features.MetaQuestSupport::UnityEngine.XR.OpenXR.Features.MetaQuestSupport.MetaQuestFeature
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Meta Quest Support
   version: 1.0.0
   featureIdInternal: com.unity.openxr.feature.metaquest
@@ -2034,7 +2034,7 @@ MonoBehaviour:
   featureIdInternal: com.unity.openxr.feature.input.handtrackingdatasource
   openxrExtensionStrings: XR_EXT_hand_tracking_data_source
   company: Unity
-  priority: 0
+  priority: -101
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
@@ -2169,7 +2169,7 @@ MonoBehaviour:
   featureIdInternal: com.unity.openxr.feature.input.handtrackingdatasource
   openxrExtensionStrings: XR_EXT_hand_tracking_data_source
   company: Unity
-  priority: 0
+  priority: -101
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
